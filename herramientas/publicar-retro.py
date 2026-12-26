@@ -96,6 +96,12 @@ def main():
     ids = event.get("client_payload", {}).get("ids")
     if not isinstance(ids, list) or not 1 <= len(ids) <= 20 or any(not isinstance(i,str) or i not in assets for i in ids) or len(ids) != len(set(ids)):
         raise ValueError("Solicitud rechazada: solo se aceptan registros autorizados")
+    if event.get("client_payload", {}).get("validate_only") is True:
+        with tempfile.TemporaryDirectory() as folder:
+            for i in ids:
+                download(assets[i], Path(folder))
+                print("DISPATCH VERIFICADO:", i, flush=True)
+        return
     for i in ids:
         publish(assets[i])
 if __name__ == "__main__":
