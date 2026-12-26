@@ -1,0 +1,18 @@
+name: Retro - comprobar dispatch
+on:
+  push:
+    branches: [retro-publicacion-lab]
+    paths: ['.github/workflows/retro-dispatch-verificar.yml']
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Solicitar validacion
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          printf '%s' '{"event_type":"retro-publicar-aprobados","client_payload":{"ids":["sbc-diagnostic"],"validate_only":true}}' | gh api --method POST "repos/$GH_REPO/dispatches" --input -
+          echo "DISPATCH ENVIADO SIN PUBLICAR"
