@@ -160,6 +160,102 @@
       "size": 524288,
       "sha256": "7fd86113c5f95f794d65807bb75ab91c93c914670c27fc813ffa2ca20a48705e",
       "license": "Homebrew libre"
+    },
+    {
+      "name": "Megaman 9 - Megaman & Bass (S)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Megaman.9.-.Megaman.Bass.S.smc",
+      "size": 4194816,
+      "sha256": "5e1f83c52fe7839ce018d1eed43e38aec6ac6ab9bf77878542658c37814be311",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "PACMAN",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/PACMAN.SMC",
+      "size": 524800,
+      "sha256": "75b4485d2476b6561f07134dddb1e0e2f18b6b998c25061ba0ee94343c8ae7b1",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Smurfs 2 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Smurfs.2.Esp.smc",
+      "size": 1311232,
+      "sha256": "18c57fe1167976d1266782ea3bc93e83649f16a368059336f0b5af611ef974f4",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario Land 3 Tatanga's Return",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.Land.3.Tatanga.s.Return.sfc",
+      "size": 4194304,
+      "sha256": "89e3b6a5505165098c135bf939617112a3340b5dc0c5fb8aa24523e649f37aee",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - Brutal Mario [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.Brutal.Mario.HACK.sfc",
+      "size": 4194816,
+      "sha256": "978c3e56cb3e3d63dc851fff1a432739fbb257e8b00d8f4f0f1bf61be62294f3",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - Mario in midgard [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.Mario.in.midgard.Esp.SMC",
+      "size": 2097664,
+      "sha256": "4eda1eae8b368618198451dfae29d104a58b73ae2dd5267b6dde67a8915deffd",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - Return to Dinosaur Land [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.Return.to.Dinosaur.Land.HACK.smc",
+      "size": 2097664,
+      "sha256": "f5b7a3ec91972742b9ad6396aaec7482fe96abf41d82a94118b9e3f57586b699",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - Super Mario Bros. 3x [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.Super.Mario.Bros.3x.HACK.smc",
+      "size": 4194816,
+      "sha256": "9ecf6b2d7eb480a1da10582e2296129f8992f097ddb552d341f12d5ad7604c02",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - The Twelve Magic Orbs [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.The.Twelve.Magic.Orbs.HACK.smc",
+      "size": 4194816,
+      "sha256": "077a57d1c877d72dfdd33fdec46bbc551d03abc48c6cc900e2d47a2c5d76aebf",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World Around The World [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.Around.The.World.HACK.smc",
+      "size": 4194304,
+      "sha256": "142986bdbad52b0988981825f6a0af39442872e420ffaad0c20842d85bdb364c",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Tin Tin 2 (E)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Tin.Tin.2.E.smc",
+      "size": 2097664,
+      "sha256": "2d73abe374417baa6d07997727fe558513bc196e42f44a01310e62a75636cb3c",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Zelda",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Zelda.SMC",
+      "size": 1049088,
+      "sha256": "d9c69c5270b2f7eac54f254688a43cc767fd5cb4f21fc079a0f9fbe09978eaec",
+      "license": "Homebrew libre"
     }
   ]
 }
