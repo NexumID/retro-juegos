@@ -1,0 +1,31 @@
+name: Retro - publicar archivos aprobados
+on:
+  repository_dispatch:
+    types: [retro-publicar-aprobados]
+  push:
+    branches: [retro-publicacion-lab]
+    paths: ['.github/workflows/retro-publicar.yml']
+permissions:
+  contents: write
+concurrency:
+  group: retro-catalogo-publicacion
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar y publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python3 herramientas/publicar-retro.py --check
+          else
+            python3 herramientas/publicar-retro.py
+          fi
