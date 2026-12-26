@@ -1,1 +1,165 @@
-{"games":[]}
+{
+  "version": 1,
+  "games": [
+    {
+      "name": "Asterix & Obelix (E)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Asterix.Obelix.E.smc",
+      "size": 1573376,
+      "sha256": "1abf4d61c17b8e0c111ae4f6518e78f4ad1c98434724b76c61ed5c70c61ee1bc",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Battletoads & Double Dragon - The Ultimate Team  [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Battletoads.Double.Dragon.-.The.Ultimate.Team.Esp.smc",
+      "size": 1049088,
+      "sha256": "74140a82da5df4fc2b3d877ef445be7795970fdcb8d880b9b7c57647510dad11",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Captain Tsubasa 5 (J)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Captain.Tsubasa.5.J.smc",
+      "size": 2097664,
+      "sha256": "83f243fcd431ed66f9aeb5eba03ebdc89994bfa6c3083fa6d8d9c5781460434b",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Captain Tsubasa III (J)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Captain.Tsubasa.III.J.smc",
+      "size": 1049088,
+      "sha256": "89df704a32c8e65a88d9fc884929adda817dc411dfa30f8dcf5ae1854f66709a",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Futbol Argentino '96 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Futbol.Argentino.96.Esp.smc",
+      "size": 2097152,
+      "sha256": "c8a1097cac967363fa8bb39e8cc4c5a226f73b964c94a07435cc5a5b689efd15",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Futbol Colombiano '96 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Futbol.Colombiano.96.Esp.smc",
+      "size": 2097664,
+      "sha256": "23ea7464455cf3e180b7d4c7f390773a1caa40d93899e115cab51d4de2756372",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Futbol excitante horrible oye [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Futbol.excitante.horrible.oye.Esp.SMC",
+      "size": 2097664,
+      "sha256": "a76620ebe1ccb7c752daa91c5c20975e28ac161b5813fed8245ededf63fbb10a",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Futbol Peruano 97 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Futbol.Peruano.97.Esp.smc",
+      "size": 2098176,
+      "sha256": "5a89c4c9b7c6e3a198e8654e1a35eeefca656041a8e0b255758aaf82ff42eabf",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "ISS",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/ISS.SMC",
+      "size": 1049088,
+      "sha256": "27c3af28c6076c322b3e57a81832f29c67e618f3c7c0ca20bb71fa23f9fc373d",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "ISSD-World Cup 2018-Rusia (Ver.Chile)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/ISSD-World.Cup.2018-Rusia.Ver.Chile.smc",
+      "size": 2621952,
+      "sha256": "755cafd4df7fff67f13099fb200f0e589ac4da5a5daccdc575fb530572cfdf6e",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Mario Hack 3 Espa1 ESP bySMW",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Mario.Hack.3.Espa1.ESP.bySMW.smc",
+      "size": 2097664,
+      "sha256": "77ed3cc07d0b1b26a9ced07b748c65096b8db0a1feda84d2d20d0bbaae1bfc67",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Mario Mushroom Kingdom ESP espa1 bySMW",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Mario.Mushroom.Kingdom.ESP.espa1.bySMW.smc",
+      "size": 2097664,
+      "sha256": "53ef8aabc47b91d0e999af8873c7f1b1f07726981142363261e1046ecbb3c060",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Mario Treasure Hunt 2 (Español)",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Mario.Treasure.Hunt.2.Espa.ol.smc",
+      "size": 4194816,
+      "sha256": "5b49daf5f88acbc081973ecfd5900a52f7c05135b9a2487f4b7f03bee8aec9c6",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Mega Man X 2 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Mega.Man.X.2.Esp.smc",
+      "size": 1572864,
+      "sha256": "e20a67d78e17b3dc99743837a02f86817d2b08181e719b33bf683d4403bf6dac",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Mega Man X 3 [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Mega.Man.X.3.Esp.smc",
+      "size": 2097664,
+      "sha256": "6cf005a27d6a6a6b9aaafa5cee97c19671b9243d0cf401794caf6adbc06b42af",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Rockman & Forte [Esp]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Rockman.Forte.Esp.smc",
+      "size": 4194816,
+      "sha256": "67f926cbc206ea9c120e07b2e4755ac231b6bfaabc2d806c0eac5fb09b830869",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario Bros. Peach's Adventure",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.Bros.Peach.s.Adventure.sfc",
+      "size": 4194304,
+      "sha256": "8bf3db4f67b36584532cc480dee83cb8ec575b108ef1ec4a9660cee32d5f7b39",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - An SMW Central Production [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.An.SMW.Central.Production.HACK.smc",
+      "size": 4194816,
+      "sha256": "ad92e57dcc2258fab97f05370519bc7e2abccc22f3b2fa0dc3abebb368bb50af",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - Marios Treasure Hunt [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.Marios.Treasure.Hunt.HACK.smc",
+      "size": 4194816,
+      "sha256": "5b49daf5f88acbc081973ecfd5900a52f7c05135b9a2487f4b7f03bee8aec9c6",
+      "license": "Homebrew libre"
+    },
+    {
+      "name": "Super Mario World - PowerFest 94 [HACK]",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/juegos-v4/Super.Mario.World.-.PowerFest.94.HACK.sfc",
+      "size": 524288,
+      "sha256": "7fd86113c5f95f794d65807bb75ab91c93c914670c27fc813ffa2ca20a48705e",
+      "license": "Homebrew libre"
+    }
+  ]
+}
