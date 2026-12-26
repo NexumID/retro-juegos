@@ -256,6 +256,14 @@
       "size": 1049088,
       "sha256": "d9c69c5270b2f7eac54f254688a43cc767fd5cb4f21fc079a0f9fbe09978eaec",
       "license": "Homebrew libre"
+    },
+    {
+      "name": "Smart Box Retro · Diagnóstico",
+      "system": "snes",
+      "rom": "https://github.com/NexumID/retro-juegos/releases/download/retro-aprobado-82e299088a377d61993d620b/sbc-diagnostic.sfc",
+      "size": 32768,
+      "sha256": "82e299088a377d61993d620bedd8e8344eaccd538d778c2937f1d32c1ee66359",
+      "license": "Diagnóstico propio Smart Box Connect (CC0)"
     }
   ]
 }
